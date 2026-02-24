@@ -1,0 +1,103 @@
+{
+  "name": "Indigo Design System",
+  "version": "1.0.0",
+  "tokens": {
+    "colors": {
+      "primary": "#6366f1",
+      "primary-light": "#818cf8",
+      "primary-dark": "#4f46e5",
+      "secondary": "#ec4899",
+      "secondary-light": "#f472b6",
+      "secondary-dark": "#db2777",
+      "accent": "#14b8a6",
+      "accent-light": "#2dd4bf",
+      "accent-dark": "#0d9488",
+      "success": "#22c55e",
+      "warning": "#f59e0b",
+      "error": "#ef4444",
+      "info": "#3b82f6",
+      "neutral-50": "#fafafa",
+      "neutral-100": "#f5f5f5",
+      "neutral-200": "#e5e5e5",
+      "neutral-300": "#d4d4d4",
+      "neutral-400": "#a3a3a3",
+      "neutral-500": "#737373",
+      "neutral-600": "#525252",
+      "neutral-700": "#404040",
+      "neutral-800": "#262626",
+      "neutral-900": "#171717",
+      "white": "#ffffff",
+      "black": "#000000",
+      "surface": "#ffffff",
+      "surface-elevated": "#f8fafc",
+      "overlay": "rgba(0, 0, 0, 0.5)"
+    },
+    "typography": {
+      "font-family": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "font-size-xs": "0.75rem",
+      "font-size-sm": "0.875rem",
+      "font-size-base": "1rem",
+      "font-size-lg": "1.125rem",
+      "font-size-xl": "1.25rem",
+      "font-size-2xl": "1.5rem",
+      "font-size-3xl": "1.875rem",
+      "font-weight-normal": "400",
+      "font-weight-medium": "500",
+      "font-weight-semibold": "600",
+      "font-weight-bold": "700",
+      "line-height-tight": "1.25",
+      "line-height-normal": "1.5",
+      "line-height-relaxed": "1.75"
+    },
+    "spacing": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px",
+      "2xl": "48px",
+      "3xl": "64px"
+    },
+    "borders": {
+      "border-radius-sm": "4px",
+      "border-radius-md": "8px",
+      "border-radius-lg": "12px",
+      "border-radius-xl": "16px",
+      "border-radius-full": "9999px",
+      "border-width": "1px",
+      "border-color": "#e5e5e5"
+    },
+    "shadows": {
+      "shadow-sm": "0 1px 2px rgba(0,0,0,0.05)",
+      "shadow-md": "0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1)",
+      "shadow-lg": "0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1)",
+      "shadow-xl": "0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1)"
+    },
+    "effects": {
+      "glassmorphism": "background: rgba(255,255,255,0.15); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.2);",
+      "transition-fast": "150ms ease-in-out",
+      "transition-normal": "300ms ease-in-out",
+      "transition-slow": "500ms ease-in-out"
+    }
+  },
+  "components": {
+    "button": {
+      "padding": "8px 16px",
+      "border-radius": "8px",
+      "font-weight": "500",
+      "font-size": "0.875rem"
+    },
+    "card": {
+      "padding": "24px",
+      "border-radius": "12px",
+      "border": "1px solid #e5e5e5",
+      "background": "#ffffff"
+    },
+    "input": {
+      "padding": "8px 12px",
+      "border-radius": "8px",
+      "border": "1px solid #d4d4d4",
+      "font-size": "0.875rem"
+    }
+  }
+}
